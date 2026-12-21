@@ -1,6 +1,7 @@
 ### Connecting dialog when you start up the game
 
-connecting-title = Space Station 14
+# Abyss: Space Station 14<Abyssal Station 14
+connecting-title = Abyssal Station 14
 connecting-exit = Exit
 connecting-retry = Retry
 connecting-reconnect = Reconnect

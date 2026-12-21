@@ -5,9 +5,9 @@ Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md)
 ## M0 — Setup
 - [x] Fork Frontier (`silentpickle2/abyss-station`), clone it, and add the `upstream` remote
 - [ ] Build and run a local client and server
-- [ ] Create the `_Abyss` folder structure
-- [ ] Branding: game name, window title, server name, lobby art placeholder
-- [ ] Commit the design docs
+- [x] Create the `_Abyss` folder structure
+- [x] Branding: game name, window title, server preset, README/LEGAL (logo and lobby art still Frontier's)
+- [x] Commit the design docs
 
 ## M1 — MVP: habitat, flood, dive
 - [ ] Ocean tile: tiles outside a grid act as endless water at the map's depth pressure

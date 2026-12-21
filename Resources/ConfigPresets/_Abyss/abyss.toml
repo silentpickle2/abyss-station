@@ -1,0 +1,79 @@
+# Abyss: server preset for Abyssal Station 14, derived from _NF/frontier.toml
+[game]
+desc = "Abyssal Station 14: a deep-sea corporate habitat on the floor of an alien ocean. Keep the habitat running, or crew your own submersible and dive into the dark for salvage, relics and profit."
+lobbyenabled = true
+lobbyduration = 180
+
+# Panic bunker off for playtesting; Frontier preset has it on
+[game.panic_bunker]
+enabled = false
+min_overall_minutes = 240
+disable_with_admins = true
+enable_without_admins = true
+show_reason = true
+custom_reason = ""
+
+[infolinks]
+github     = "https://github.com/silentpickle2/abyss-station"
+bug_report = "https://github.com/silentpickle2/abyss-station/issues"
+
+[net]
+max_connections = 1024
+tickrate = 30
+
+[vote]
+restart_required_ratio = 0.85
+preset_enabled = false
+
+[netres]
+limit = 10.0
+
+[admin]
+see_own_notes = true
+deadmin_on_join = true
+allow_multi_server_play = false
+
+[admin.alert]
+min_players_sharing_connection = 2
+
+[server]
+id = "abyss"
+rules_file = "FrontierRuleset"
+uptime_restart_minutes = 0
+
+# general mrp stuff
+[ic]
+flavor_text = true
+punctuation = true
+
+[worldgen]
+enabled = true
+
+[rules]
+time = 60
+
+[ahelp]
+admin_prefix = false
+admin_prefix_webhook = false
+
+[votekick]
+enabled = false
+eligible_number = 5
+initiator_ghost_requirement = false
+voter_ghost_requirement = false
+
+[atmos]
+space_wind = true
+
+[shuttle]
+arrivals = false
+emergency_dock_time = 360 # an extra 2 minutes over the default
+emergency_transit_time_min = 300
+auto_call_extension_time = 45
+emergency_early_launch_allowed = false
+
+[biomass]
+easy_mode = false # reclaimer can work on soul-ful bodies, mrp server
+
+[control]
+storage_limit = 3

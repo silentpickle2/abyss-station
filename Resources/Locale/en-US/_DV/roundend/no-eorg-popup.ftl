@@ -1,5 +1,6 @@
 # Frontier: edits to title and messages
-no-eorg-popup-title = Frontier Station
+# Abyss: Frontier Station<Abyssal Station 14
+no-eorg-popup-title = Abyssal Station 14
 no-eorg-popup-label = Welcome to the End of Round!
 no-eorg-popup-message = [bold]End-of-round griefing (EORG)[/bold] is [color=#DD0000]not allowed[/color]. Please stay in character until the lobby screen appears to maintain an immersive environment for everyone. Thank you for respecting the community rules!
 no-eorg-popup-rule = [bold][color=#a4885c]Significant end-of-round griefing (EORG) is not allowed.[/color][/bold]
