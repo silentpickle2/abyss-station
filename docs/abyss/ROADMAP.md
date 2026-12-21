@@ -29,9 +29,9 @@ Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md)
 
 ## M3 — Departments
 - [ ] Geothermal vent power plant, tidal turbines, fission reactor
-- [ ] Electrolysis and desalination life support
+- [x] Electrolysis and desalination life support (placeholder art, boards not yet researchable)
 - [ ] Sub reactor and power distribution
-- [ ] Nitrogen load, the bends, hyperbaric chamber
+- [x] Nitrogen load, the bends, hyperbaric chamber (placeholder chamber art)
 - [ ] Split between Corporate Security and Maritime Patrol
 - [ ] Descent pod for arrivals and the ascent sub for evac
 - [ ] Cargo and logistics reskin
@@ -44,7 +44,7 @@ Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md)
 - [ ] Ore and vent mining
 - [ ] Dive mech
 - [ ] Deployable outpost modules
-- [ ] Fauna: ambient wildlife, predators, leviathans (33 animated 4-direction sprites done, mob prototypes and AI to do)
+- [x] Fauna: ambient wildlife, predators, leviathans (33 mobs, aquatic breathing, depth-zone spawning; ambient fish do not flee yet)
 
 ## M5 — Polish and antagonists
 - [ ] Full visual pass: caustics, particulates, light falloff by depth
