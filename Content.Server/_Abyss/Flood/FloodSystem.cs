@@ -194,7 +194,10 @@ public sealed partial class FloodSystem : EntitySystem
     {
         var xform = Transform(entity);
         if (xform.GridUid is not { } gridUid || !TryComp(gridUid, out MapGridComponent? grid))
-            return 0f;
+        {
+            // Off-grid on an ocean map means open water.
+            return xform.MapUid is { } map && HasComp<OceanMapComponent>(map) ? 1f : 0f;
+        }
 
         var index = _map.WorldToTile(gridUid, grid, _xform.GetWorldPosition(xform));
         return GetWaterLevelInternal(gridUid, index);
