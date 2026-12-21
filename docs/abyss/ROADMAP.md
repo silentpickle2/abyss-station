@@ -10,9 +10,9 @@ Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md)
 - [x] Commit the design docs
 
 ## M1 — MVP: habitat, flood, dive
-- [ ] Ocean tile: tiles outside a grid act as endless water at the map's depth pressure
-- [ ] Flood system v1: per-tile water level inside atmos, air displacement, spreading through non-airtight tiles, breaches, drowning
-- [ ] Waterline overlay for flooded tiles, plus a basic tint outside
+- [x] Ocean tile: tiles outside a grid act as endless water at the map's depth pressure
+- [x] Flood system v1: per-tile water level inside atmos, air displacement, spreading through non-airtight tiles, breaches, drowning
+- [x] Waterline overlay for flooded tiles (outside tint still to do)
 - [ ] Scuba gear and swimming movement with drag
 - [ ] Seafloor map with one small habitat
 - [ ] Classic jobs added or renamed according to the mapping in DESIGN.md, with recolored placeholder sprites
