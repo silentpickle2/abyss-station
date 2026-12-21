@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station). Concept sprite, single direction.",
+  "size": {
+    "x": 128,
+    "y": 128
+  },
+  "states": [
+    {
+      "name": "icon"
+    }
+  ]
+}
