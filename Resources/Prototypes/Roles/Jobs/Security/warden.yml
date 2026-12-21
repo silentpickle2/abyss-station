@@ -29,7 +29,8 @@
   # - !type:AddImplantSpecial
   #   implants: [ MindShieldImplant ]
   ## End Frontier: commented out stuff above
-  setPreference: false # Frontier
+  # Abyss: habitat job, selectable
+  setPreference: true # Frontier: false
   accessGroups: # Frontier
   - GeneralAccess # Frontier
 

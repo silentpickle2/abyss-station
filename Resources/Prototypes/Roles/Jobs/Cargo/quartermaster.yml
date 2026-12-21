@@ -3,7 +3,8 @@
   name: job-name-qm
   description: job-description-qm
   playTimeTracker: JobQuartermaster
-  setPreference: false # Frontier
+  # Abyss: habitat job, selectable
+  setPreference: true # Frontier: false
   requirements:
     - !type:RoleTimeRequirement
       role: JobCargoTechnician

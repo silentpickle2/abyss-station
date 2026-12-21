@@ -3,7 +3,8 @@
   name: job-name-cargotech
   description: job-description-cargotech
   playTimeTracker: JobCargoTechnician
-  setPreference: false # Frontier
+  # Abyss: habitat job, selectable
+  setPreference: true # Frontier: false
   requirements:
     - !type:OverallPlaytimeRequirement
       time: 10800

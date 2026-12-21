@@ -5,7 +5,10 @@
   color: "#A46106"
   weight: -90
   primary: false
-  editorHidden: true # Frontier
+  # Abyss: Cargo (Logistics) enabled for habitat
+  roles:
+  - CargoTechnician
+  - SalvageSpecialist
 
 - type: department
   id: Civilian
@@ -60,13 +63,14 @@
   description: department-NFCommand-description # Frontier
   color: "#334E6D"
   roles:
-  # - Captain # Frontier
-  # - ChiefEngineer # Frontier
-  # - ChiefMedicalOfficer # Frontier
-  # - HeadOfPersonnel # Frontier
-  # - HeadOfSecurity # Frontier
-  # - ResearchDirector # Frontier
-  # - Quartermaster # Frontier
+  # Abyss: habitat command roles enabled
+  - Captain
+  - ChiefEngineer
+  - ChiefMedicalOfficer
+  - HeadOfPersonnel
+  - HeadOfSecurity
+  - ResearchDirector
+  - Quartermaster
   # - CentralCommandOfficial # Frontier
   # - CBURN # Frontier
   # - ERTLeader # Frontier
@@ -82,7 +86,7 @@
   - StationTrafficController # Frontier
   primary: false
   weight: 100
-  editorHidden: true # Frontier
+  # Abyss: Command shown in the editor
 
 - type: department
   id: Engineering
@@ -92,9 +96,9 @@
   weight: -94
   primary: false
   roles:
-  # - AtmosphericTechnician # Frontier
-  # - ChiefEngineer # Frontier
-  # - StationEngineer # Frontier
+  # Abyss: habitat engineering roles enabled
+  - AtmosphericTechnician
+  - StationEngineer
   # - TechnicalAssistant # Frontier
   - PlantManager # Frontier
   - PlantTechnician # Frontier
@@ -106,7 +110,10 @@
   color: "#52B4E9"
   weight: -93
   primary: false
-  editorHidden: true # Frontier
+  # Abyss: Medical enabled for habitat
+  roles:
+  - MedicalDoctor
+  - Chemist
 
 - type: department
   id: Security
@@ -138,7 +145,9 @@
   color: "#D381C9"
   weight: -92
   primary: false
-  editorHidden: true # Frontier
+  # Abyss: Science (Research) enabled for habitat
+  roles:
+  - Scientist
 
 - type: department
   id: Silicon
