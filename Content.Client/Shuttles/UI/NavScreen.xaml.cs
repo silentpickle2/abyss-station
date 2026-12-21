@@ -35,6 +35,7 @@ public sealed partial class NavScreen : BoxContainer
         DockToggle.Pressed = NavRadar.ShowDocks;
 
         NfInitialize(); // Frontier Initialization for the NavScreen
+        AbyssSonarInitialize(); // Abyss
     }
 
     // Frontier - IFF search
@@ -97,6 +98,7 @@ public sealed partial class NavScreen : BoxContainer
     protected override void Draw(DrawingHandleScreen handle)
     {
         base.Draw(handle);
+        AbyssSonarUpdate(); // Abyss
 
         if (!_entManager.TryGetComponent(_shuttleEntity, out TransformComponent? gridXform) ||
             !_entManager.TryGetComponent(_shuttleEntity, out PhysicsComponent? gridBody))
