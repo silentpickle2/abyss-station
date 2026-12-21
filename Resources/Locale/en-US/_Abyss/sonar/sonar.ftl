@@ -1,0 +1,11 @@
+sonar-header = SONAR
+sonar-mode-passive = Passive
+sonar-mode-active = ACTIVE PING
+sonar-ping-button = PING
+sonar-ping-button-cooldown = PING ({ $seconds }s)
+sonar-ping-tooltip = Emit an active ping for greater range and detail. Loud: fauna and other ships will hear it.
+sonar-noise-label = Noise
+sonar-noise-quiet = Quiet
+sonar-noise-moderate = Moderate
+sonar-noise-loud = Loud
+sonar-noise-value = { $level } ({ $label })

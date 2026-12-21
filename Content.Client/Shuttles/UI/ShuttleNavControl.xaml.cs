@@ -149,6 +149,7 @@ public sealed partial class ShuttleNavControl : BaseShuttleControl
         base.Draw(handle);
 
         DrawBacking(handle);
+        AbyssSonarPreDraw(handle); // Abyss
         DrawCircles(handle);
 
         // No data
@@ -438,6 +439,7 @@ public sealed partial class ShuttleNavControl : BaseShuttleControl
 
         // Draw all blips on the map at this point.
         NFDrawBlips(handle, blipDataList);
+        AbyssSonarPostDraw(handle); // Abyss
         // End Frontier: draw target
 
         // If we've set the controlling console, and it's on a different grid
