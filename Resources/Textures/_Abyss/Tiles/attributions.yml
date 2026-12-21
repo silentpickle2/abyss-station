@@ -1,0 +1,160 @@
+- files: ["Seafloor/sand.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/sand_ripple.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/silt.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/abyssal_silt.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/basalt.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/basalt_cracked.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/shell_gravel.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/kelp_bed.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/algae_mat.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/coral_rubble.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/sulfur_crust.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/black_sand.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/marine_snow.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/ice_seabed.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/sea_grass.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/iron_sediment.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/deck_teal.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/deck_dark.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/catwalk_grate.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/rubber_mat.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/lab_white.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/medbay_teal.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/hazard_stripe.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/deck_rusted.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/diamond_plate.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/porthole_glass.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/carpet_navy.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/drain_grate.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/deck_mono.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/checker_teal.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/freezer.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Habitat/cargo_deck.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
