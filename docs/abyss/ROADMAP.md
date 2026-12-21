@@ -1,0 +1,55 @@
+# Abyssal Station 14 — Roadmap
+
+Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md) for the details of each system.
+
+## M0 — Setup
+- [x] Fork Frontier (`silentpickle2/abyss-station`), clone it, and add the `upstream` remote
+- [ ] Build and run a local client and server
+- [ ] Create the `_Abyss` folder structure
+- [ ] Branding: game name, window title, server name, lobby art placeholder
+- [ ] Commit the design docs
+
+## M1 — MVP: habitat, flood, dive
+- [ ] Ocean tile: tiles outside a grid act as endless water at the map's depth pressure
+- [ ] Flood system v1: per-tile water level inside atmos, air displacement, spreading through non-airtight tiles, breaches, drowning
+- [ ] Waterline overlay for flooded tiles, plus a basic tint outside
+- [ ] Scuba gear and swimming movement with drag
+- [ ] Seafloor map with one small habitat
+- [ ] Classic jobs added or renamed according to the mapping in DESIGN.md, with recolored placeholder sprites
+- [ ] Frontier ships kept as stand-ins for subs
+
+## M2 — Depth and subs
+- [ ] Depth zones and crush ratings for subs, suits and divers
+- [ ] Hull stress and leaks below crush depth
+- [ ] Sonar console (passive mode and active ping)
+- [ ] Noise system and the helm noise meter
+- [ ] Compartment pumps and watertight bulkheads
+- [ ] Heavy diving suits that walk the seafloor, and underwater scooters
+- [ ] Procedural seafloor terrain
+
+## M3 — Departments
+- [ ] Geothermal vent power plant, tidal turbines, fission reactor
+- [ ] Electrolysis and desalination life support
+- [ ] Sub reactor and power distribution
+- [ ] Nitrogen load, the bends, hyperbaric chamber
+- [ ] Split between Corporate Security and Maritime Patrol
+- [ ] Descent pod for arrivals and the ascent sub for evac
+- [ ] Cargo and logistics reskin
+
+## M4 — Content
+- [ ] Expedition themes and mission types
+- [ ] Relic reskin of xenoarchaeology, with water-specific triggers and effects
+- [ ] Handheld scanner feeding the tech tree
+- [ ] Specimen containment tanks
+- [ ] Ore and vent mining
+- [ ] Dive mech
+- [ ] Deployable outpost modules
+- [ ] Fauna: ambient wildlife, predators, leviathans
+
+## M5 — Polish and antagonists
+- [ ] Full visual pass: caustics, particulates, light falloff by depth
+- [ ] Antagonist reskins (saboteurs, rival-corp strike team)
+- [ ] Eldritch and precursor content for the deep zone
+- [ ] Crewed sub weapons
+- [ ] Blind-piloting events
+- [ ] Sound and music pass
