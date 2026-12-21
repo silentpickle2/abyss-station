@@ -1,0 +1,17 @@
+# Raw ocean water. Undrinkable: it dehydrates and makes you sick.
+- type: reagent
+  id: Seawater
+  name: reagent-name-seawater
+  group: Drinks
+  desc: reagent-desc-seawater
+  physicalDesc: reagent-physical-desc-translucent
+  flavor: salty
+  color: "#3f7fa8"
+  recognizable: true
+  metabolisms:
+    Drink:
+      effects:
+      - !type:SatiateThirst
+        factor: -2
+      - !type:ChemVomit
+        probability: 0.2

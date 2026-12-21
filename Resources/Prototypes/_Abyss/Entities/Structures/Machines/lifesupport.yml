@@ -1,0 +1,67 @@
+# Underwater life support machines. Sprites are tinted placeholders.
+# TODO(art): dedicated electrolyzer and desalinator sprites.
+- type: entity
+  id: AbyssElectrolyzer
+  parent: [ BaseMachinePowered, ConstructibleMachine ]
+  name: seawater electrolyzer
+  description: Splits seawater into breathable oxygen and feeds it into the connected pipe. Activate to switch it on or off. Needs an open sea or flooded tile beside it.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: Structures/Piping/Atmospherics/miners.rsi
+    state: miner
+    color: "#7fd4ff"
+  - type: ApcPowerReceiver
+    powerLoad: 15000
+  - type: Machine
+    board: AbyssElectrolyzerMachineCircuitBoard
+  - type: SeawaterIntake
+  - type: Electrolyzer
+    oxygenRate: 1
+    maxPressure: 1000
+  - type: NodeContainer
+    nodes:
+      pipe:
+        !type:PipeNode
+        nodeGroupID: Pipe
+        pipeDirection: South
+  - type: PointLight
+    enabled: false
+    radius: 1.5
+    energy: 0.6
+    color: "#7fd4ff"
+
+- type: entity
+  id: AbyssDesalinator
+  parent: [ BaseMachinePowered, ConstructibleMachine ]
+  name: desalinator
+  description: Turns seawater into drinking water. Fill a container from the tank. Activate to switch it on or off. Needs an open sea or flooded tile beside it.
+  placement:
+    mode: SnapgridCenter
+  components:
+  - type: Sprite
+    sprite: Structures/Storage/tanks.rsi
+    state: watertank-2
+    color: "#b5e8d6"
+  - type: ApcPowerReceiver
+    powerLoad: 5000
+  - type: Machine
+    board: AbyssDesalinatorMachineCircuitBoard
+  - type: SeawaterIntake
+  - type: Desalinator
+  - type: SolutionContainerManager
+    solutions:
+      tank:
+        maxVol: 500
+      brine:
+        maxVol: 50
+  - type: DrainableSolution
+    solution: tank
+  - type: ExaminableSolution
+    solution: tank
+  - type: PointLight
+    enabled: false
+    radius: 1.5
+    energy: 0.6
+    color: "#b5e8d6"
