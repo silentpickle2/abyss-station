@@ -1,0 +1,35 @@
+# Placeholder icons reuse upstream alert sprites.
+- type: alert
+  id: AbyssNitrogen
+  icons:
+  - sprite: /Textures/Interface/Alerts/pressure.rsi
+    state: highpressure1
+  - sprite: /Textures/Interface/Alerts/pressure.rsi
+    state: highpressure1
+  - sprite: /Textures/Interface/Alerts/pressure.rsi
+    state: highpressure1
+  - sprite: /Textures/Interface/Alerts/pressure.rsi
+    state: highpressure2
+  - sprite: /Textures/Interface/Alerts/pressure.rsi
+    state: highpressure2
+  maxSeverity: 4
+  name: alerts-abyss-nitrogen-name
+  description: alerts-abyss-nitrogen-desc
+
+- type: alert
+  id: AbyssBends
+  icons:
+  - sprite: /Textures/Interface/Alerts/pressure.rsi
+    state: highpressure2
+  - sprite: /Textures/Interface/Alerts/pressure.rsi
+    state: highpressure2
+  - sprite: /Textures/Interface/Alerts/pressure.rsi
+    state: highpressure2
+  maxSeverity: 2
+  name: alerts-abyss-bends-name
+  description: alerts-abyss-bends-desc
+
+- type: entity
+  parent: StatusEffectSlowdown
+  id: AbyssBendsSlowdownStatusEffect
+  name: decompression sickness slowdown

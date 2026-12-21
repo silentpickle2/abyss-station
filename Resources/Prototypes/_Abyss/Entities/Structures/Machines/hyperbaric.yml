@@ -1,0 +1,33 @@
+# Hyperbaric chamber: buckle a patient in to treat the bends.
+# TODO(art): placeholder sprite is the cryo pod with a tint.
+- type: entity
+  id: AbyssHyperbaricChamber
+  parent: [BaseStructure, BaseMachinePowered]
+  name: hyperbaric chamber
+  description: A pressure chamber for treating decompression sickness. Strap a diver in and keep it powered.
+  components:
+  - type: Sprite
+    sprite: Structures/Machines/Medical/cryopod.rsi
+    state: pod-open
+    color: "#c9a14a"
+    drawdepth: Mobs
+  - type: Anchorable
+  # Passable like a bed so a buckled patient is not pushed out by collision.
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.2
+        density: 100
+        mask:
+        - TableMask
+  - type: InteractionOutline
+  - type: Damageable
+    damageContainer: StructuralInorganic
+    damageModifierSet: StructuralMetallic
+  - type: ApcPowerReceiver
+    powerLoad: 2000
+  - type: Strap
+    position: Stand
+  - type: HyperbaricChamber
