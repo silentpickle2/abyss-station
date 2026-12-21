@@ -23,7 +23,7 @@ Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md)
 - [x] Hull stress and leaks below crush depth
 - [x] Sonar console (passive mode and active ping)
 - [x] Noise system and the helm noise meter
-- [ ] Compartment pumps and watertight bulkheads
+- [x] Compartment pumps and watertight bulkheads (pumps delete water for now; discharge routing later)
 - [x] Heavy diving suits that walk the seafloor, and underwater scooters
 - [ ] Procedural seafloor terrain
 
