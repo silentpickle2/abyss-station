@@ -10,7 +10,7 @@ namespace Content.Server.Atmos
     ///     Internal Atmos class that stores data about the atmosphere in a grid.
     ///     You shouldn't use this directly, use <see cref="AtmosphereSystem"/> instead.
     /// </summary>
-    [Access(typeof(AtmosphereSystem), typeof(GasTileOverlaySystem), typeof(AtmosDebugOverlaySystem))]
+    [Access(typeof(AtmosphereSystem), typeof(GasTileOverlaySystem), typeof(AtmosDebugOverlaySystem), typeof(Content.Server._Abyss.Flood.FloodSystem))] // Abyss: flood system reads/writes tile data
     [DataDefinition]
     public sealed partial class TileAtmosphere : IGasMixtureHolder
     {
@@ -98,6 +98,14 @@ namespace Content.Server.Atmos
         [ViewVariables]
         public GasMixture? AirArchived;
 
+        // Abyss: per-tile water level (0..1) owned by the flood system
+        /// <summary>
+        /// Fraction of this tile filled with water, 0 (dry) to 1 (fully flooded). Owned by FloodSystem.
+        /// </summary>
+        [ViewVariables(VVAccess.ReadWrite)]
+        public float WaterLevel;
+        // End Abyss
+
         [DataField("lastShare")]
         public float LastShare;
 
@@ -155,6 +163,7 @@ namespace Content.Server.Atmos
             Space = other.Space;
             NoGridTile = other.NoGridTile;
             MapAtmosphere = other.MapAtmosphere;
+            WaterLevel = other.WaterLevel; // Abyss
             Air = other.Air?.Clone();
             AirArchived = Air != null ? Air.Clone() : null;
         }
