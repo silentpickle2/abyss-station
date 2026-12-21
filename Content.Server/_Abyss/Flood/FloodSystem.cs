@@ -6,6 +6,7 @@ using Content.Server.Body.Systems;
 using Content.Shared._Abyss.Flood;
 using Content.Shared.Atmos;
 using Robust.Shared.Map.Components;
+using Robust.Shared.Map;
 
 namespace Content.Server._Abyss.Flood;
 
@@ -53,12 +54,22 @@ public sealed partial class FloodSystem : EntitySystem
         public HashSet<TileAtmosphere> Active = new();
         public HashSet<TileAtmosphere> Next = new();
         public float ScanTimer;
+
+        /// <summary>Tiles currently above the dry threshold, used to keep their air displaced.</summary>
+        public HashSet<TileAtmosphere> Flooded = new();
+
+        /// <summary>While positive, sources are scanned every tick (set when airtightness or tiles change).</summary>
+        public float FastScanTime;
     }
+
+    /// <summary>Seconds of per-tick source scanning after the grid's tiles or airtight entities change.</summary>
+    public const float FastScanDuration = 3f;
 
     private readonly Dictionary<EntityUid, GridState> _states = new();
     private readonly Dictionary<TileAtmosphere, float> _deltas = new();
     private readonly List<(TileAtmosphere Tile, float Delta)> _deltaList = new();
     private readonly List<EntityUid> _staleGrids = new();
+    private readonly List<TileAtmosphere> _staleTiles = new();
     private float _accumulator;
 
     public override void Initialize()
@@ -66,6 +77,8 @@ public sealed partial class FloodSystem : EntitySystem
         base.Initialize();
 
         SubscribeLocalEvent<OceanMapComponent, ComponentStartup>(OnOceanStartup);
+        SubscribeLocalEvent<AirtightChanged>(OnAirtightChanged);
+        SubscribeLocalEvent<TileChangedEvent>(OnTileChanged);
         SubscribeLocalEvent<RespiratorComponent, InhaleLocationEvent>(OnInhaleLocation,
             after: new[] { typeof(InternalsSystem) });
     }
@@ -97,17 +110,21 @@ public sealed partial class FloodSystem : EntitySystem
                 }
 
                 state!.ScanTimer -= dt;
-                if (state.ScanTimer <= 0f)
+                state.FastScanTime -= dt;
+                if (state.ScanTimer <= 0f || state.FastScanTime > 0f)
                 {
                     state.ScanTimer = ScanInterval;
                     ScanSources(uid, atmos, state);
                 }
             }
 
-            if (!hasState || state!.Active.Count == 0)
+            if (!hasState)
                 continue;
 
-            Step(uid, atmos, state, ocean);
+            if (state!.Active.Count > 0)
+                Step(uid, atmos, state, ocean);
+
+            ClampFloodedAir(state);
         }
 
         // Drop state for grids that no longer exist.
@@ -122,6 +139,27 @@ public sealed partial class FloodSystem : EntitySystem
         {
             _states.Remove(uid);
         }
+    }
+
+    private void OnAirtightChanged(ref AirtightChanged ev)
+    {
+        if (ev.Position.Grid != default)
+            RequestFastScan(ev.Position.Grid);
+    }
+
+    private void OnTileChanged(ref TileChangedEvent ev)
+    {
+        RequestFastScan(ev.Entity.Owner);
+    }
+
+    /// <summary>
+    /// Makes the grid scan for new ocean sources every tick for a short while, so breaches start flooding
+    /// as soon as atmos marks the tile as exposed to the map instead of waiting for the periodic scan.
+    /// </summary>
+    private void RequestFastScan(EntityUid grid)
+    {
+        if (_states.TryGetValue(grid, out var state))
+            state.FastScanTime = FastScanDuration;
     }
 
     private void OnOceanStartup(Entity<OceanMapComponent> ent, ref ComponentStartup args)
@@ -209,11 +247,7 @@ public sealed partial class FloodSystem : EntitySystem
         if (!TryGetTile(grid, index, out var atmos, out var tile))
             return;
 
-        if (!_states.TryGetValue(grid, out var state))
-        {
-            state = new GridState();
-            _states[grid] = state;
-        }
+        var state = EnsureState(grid);
 
         ApplyLevel(grid, atmos, tile, level);
         state.Active.Add(tile);

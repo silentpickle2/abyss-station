@@ -1,0 +1,63 @@
+# Bilge pumps and watertight bulkheads.
+- type: entity
+  id: BilgePump
+  parent: BaseMachinePowered
+  name: bilge pump
+  description: Pumps water out of the surrounding compartment. Activate to switch it on or off.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Tools/bilge_pump.rsi
+    state: icon
+  - type: WaterPump
+    removalRate: 0.15
+  - type: ApcPowerReceiver
+    powerLoad: 500
+  - type: PointLight
+    enabled: false
+    radius: 2
+    energy: 0.8
+    color: "#4fa6ff"
+
+- type: entity
+  id: BilgePumpPortable
+  parent: BaseItem
+  name: portable bilge pump
+  description: A hand-carried pump. Place it in a flooded compartment and activate it.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Tools/bilge_pump.rsi
+    state: icon
+  - type: WaterPump
+    removalRate: 0.1
+    requiresPower: false
+  - type: PointLight
+    enabled: false
+    radius: 1.5
+    energy: 0.6
+    color: "#4fa6ff"
+
+- type: entity
+  id: WatertightBulkhead
+  parent: BlastDoor
+  name: watertight bulkhead
+  description: A heavy sealed door. It holds back the sea, but is hard to force open against a flooded compartment.
+  components:
+  - type: Door
+    clickOpen: true
+  - type: WatertightBulkhead
+
+- type: entity
+  id: WatertightBulkheadOpen
+  parent: WatertightBulkhead
+  suffix: Open
+  components:
+  - type: Door
+    state: Open
+  - type: Occluder
+    enabled: false
+  - type: Physics
+    canCollide: false
+  - type: Airtight
+    airBlocked: false
+  - type: RadiationBlocker
+    enabled: false

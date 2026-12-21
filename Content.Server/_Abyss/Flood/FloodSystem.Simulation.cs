@@ -132,6 +132,14 @@ public sealed partial class FloodSystem
 
         tile.WaterLevel = level;
 
+        if (_states.TryGetValue(grid, out var state))
+        {
+            if (level > FloodConstants.DryThreshold)
+                state.Flooded.Add(tile);
+            else
+                state.Flooded.Remove(tile);
+        }
+
         if (!tile.NoGridTile)
             NotifyLevelChanged(grid, tile.GridIndices, old, level);
 
@@ -183,5 +191,94 @@ public sealed partial class FloodSystem
             null,
             target.GridIndices,
             excite: true);
+    }
+}
+
+public sealed partial class FloodSystem
+{
+    /// <summary>
+    /// Keeps the gas in flooded tiles at or below (1 - level) of a standard dry tile, so atmos does not
+    /// refill water-filled tiles with air from their neighbours. Only touches tiles in the flooded set.
+    /// </summary>
+    private void ClampFloodedAir(GridState state)
+    {
+        if (state.Flooded.Count == 0)
+            return;
+
+        _staleTiles.Clear();
+        foreach (var tile in state.Flooded)
+        {
+            if (tile.WaterLevel <= FloodConstants.DryThreshold)
+            {
+                _staleTiles.Add(tile);
+                continue;
+            }
+
+            var air = tile.Air;
+            if (air == null || air.Immutable || tile.MapAtmosphere)
+                continue;
+
+            var cap = Atmospherics.MolesCellStandard * (1f - tile.WaterLevel);
+            var total = air.TotalMoles;
+            if (total <= cap || total <= 0f)
+                continue;
+
+            // Excess gas is discarded.
+            air.RemoveRatio(Math.Clamp(1f - cap / total, 0f, 1f));
+        }
+
+        foreach (var tile in _staleTiles)
+        {
+            state.Flooded.Remove(tile);
+        }
+    }
+
+    private GridState EnsureState(EntityUid grid)
+    {
+        if (!_states.TryGetValue(grid, out var state))
+        {
+            state = new GridState();
+            _states[grid] = state;
+        }
+
+        return state;
+    }
+
+    private float RemoveWaterInternal(EntityUid grid, Vector2i index, float amount)
+    {
+        if (amount <= 0f || !TryGetTile(grid, index, out var atmos, out var tile))
+            return 0f;
+
+        // Ocean sources are infinite.
+        if (IsOceanSource(grid, tile))
+            return 0f;
+
+        var removed = Math.Min(amount, tile.WaterLevel);
+        if (removed <= 0f)
+            return 0f;
+
+        var state = EnsureState(grid);
+        var level = tile.WaterLevel - removed;
+        ApplyLevel(grid, atmos, tile, level < FloodConstants.DryThreshold / 4f ? 0f : level);
+        state.Active.Add(tile);
+        return removed;
+    }
+
+    private float AddWaterInternal(EntityUid grid, Vector2i index, float amount)
+    {
+        if (amount <= 0f || !TryGetTile(grid, index, out var atmos, out var tile))
+            return 0f;
+
+        if (IsOceanSource(grid, tile))
+            return 0f;
+
+        var added = Math.Min(amount, 1f - tile.WaterLevel);
+        if (added <= 0f)
+            return 0f;
+
+        var state = EnsureState(grid);
+        ApplyLevel(grid, atmos, tile, tile.WaterLevel + added);
+        state.Active.Add(tile);
+        return added;
     }
 }

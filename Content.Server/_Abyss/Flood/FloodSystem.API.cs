@@ -43,6 +43,32 @@ public sealed partial class FloodSystem
     }
 
     /// <summary>
+    /// Removes up to <paramref name="amount"/> of water level from a tile and wakes it so neighbours re-equalize.
+    /// Ocean source tiles are infinite and are not drained. Returns the amount actually removed.
+    /// </summary>
+    public float RemoveWater(EntityUid grid, Vector2i tile, float amount)
+    {
+        return RemoveWaterInternal(grid, tile, amount);
+    }
+
+    /// <summary>
+    /// Adds up to <paramref name="amount"/> of water level to a tile (capped at full) and wakes it.
+    /// Returns the amount actually added.
+    /// </summary>
+    public float AddWater(EntityUid grid, Vector2i tile, float amount)
+    {
+        return AddWaterInternal(grid, tile, amount);
+    }
+
+    /// <summary>
+    /// Returns true if the tile is currently an infinite ocean source (exposed to the map atmosphere).
+    /// </summary>
+    public bool IsSource(EntityUid grid, Vector2i tile)
+    {
+        return TryGetTile(grid, tile, out _, out var t) && IsOceanSource(grid, t);
+    }
+
+    /// <summary>
     /// Enumerates all tiles on a grid with a water level above <see cref="FloodConstants.DryThreshold"/>.
     /// Used for full-state network syncs.
     /// </summary>
