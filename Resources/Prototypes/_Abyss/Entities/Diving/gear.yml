@@ -7,6 +7,8 @@
   name: scuba tank
   description: A compressed air tank for diving. Wear it on your back and connect it to a dive mask.
   components:
+  - type: CrushRating
+    maxDepth: 100
   - type: Sprite
     sprite: _Abyss/Objects/Diving/scuba_tank.rsi
     state: icon
@@ -26,6 +28,8 @@
   name: rebreather
   description: A closed-circuit breathing unit with a large gas reserve. Supplies breathable air for much longer than a scuba tank.
   components:
+  - type: CrushRating
+    maxDepth: 150
   - type: Sprite
     sprite: _Abyss/Objects/Diving/rebreather.rsi
     state: icon
@@ -57,6 +61,8 @@
   name: dive helmet
   description: A rigid pressure helmet for deep work. Seals against a dive suit and works with internals.
   components:
+  - type: CrushRating
+    maxDepth: 200
   - type: Sprite
     sprite: _Abyss/Objects/Diving/dive_helmet.rsi
     state: icon
@@ -120,3 +126,5 @@
     - id: AbyssDiveLight
     - id: AbyssRebreather
     - id: AbyssDiveHelmet
+    - id: AbyssWeightBelt
+    - id: AbyssDiveScooter

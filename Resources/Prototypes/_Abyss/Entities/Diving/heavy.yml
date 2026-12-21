@@ -1,0 +1,73 @@
+# Heavy diving gear and the dive scooter. Crush ratings in meters.
+
+- type: entity
+  parent: ClothingOuterHardsuitBase
+  id: AbyssHeavyDiveSuit
+  name: heavy diving suit
+  description: A massive pressure suit with lead-weighted boots. Rated for extreme depths, but you will sink and have to walk the seafloor.
+  components:
+  - type: Sprite
+    sprite: Clothing/OuterClothing/Hardsuits/atmospherics.rsi
+  - type: Clothing
+    sprite: Clothing/OuterClothing/Hardsuits/atmospherics.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 0.55
+    sprintModifier: 0.55
+  - type: ToggleableClothing
+    clothingPrototype: AbyssHeavyDiveHelmet
+  - type: CrushRating
+    maxDepth: 800
+  - type: HeavyDiver
+
+- type: entity
+  parent: ClothingHeadHardsuitBase
+  id: AbyssHeavyDiveHelmet
+  name: heavy diving helmet
+  description: A brass-and-steel helmet that mates with the heavy diving suit.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Diving/dive_helmet.rsi
+    state: icon
+  - type: Item
+    sprite: Clothing/Head/Helmets/eva.rsi
+  - type: Clothing
+    sprite: Clothing/Head/Helmets/eva.rsi
+  - type: CrushRating
+    maxDepth: 800
+
+- type: entity
+  parent: ClothingBeltBase
+  id: AbyssWeightBelt
+  name: weight belt
+  description: Lead weights on a belt. Keeps you on the seafloor, but you will not be able to swim.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Diving/weight_belt.rsi
+    state: icon
+  - type: Item
+    sprite: Clothing/Belt/utility.rsi
+  - type: Clothing
+    sprite: Clothing/Belt/utility.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 0.9
+    sprintModifier: 0.9
+  - type: HeavyDiver
+
+- type: entity
+  parent: [BaseItem, PowerCellSlotMediumItem]
+  id: AbyssDiveScooter
+  name: dive scooter
+  description: A handheld underwater propulsion unit. Toggle it on while swimming to move much faster. Needs a power cell.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Diving/dive_scooter.rsi
+    state: icon
+  - type: Item
+    sprite: Objects/Tools/flashlight.rsi
+    size: Normal
+  - type: ItemToggle
+  - type: PowerCellDraw
+    drawRate: 40
+  - type: ToggleCellDraw
+  - type: DiveScooter
+    speedMultiplier: 1.8

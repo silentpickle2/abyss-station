@@ -1,0 +1,27 @@
+# Depth zones. A depth belongs to the zone with the highest minDepth not above it.
+- type: depthZone
+  id: AbyssZoneShelf
+  name: abyss-depth-zone-shelf
+  minDepth: 0
+  maxDepth: 200
+  ambientLight: 1.0
+
+- type: depthZone
+  id: AbyssZoneTwilight
+  name: abyss-depth-zone-twilight
+  minDepth: 200
+  maxDepth: 500
+  ambientLight: 0.5
+
+- type: depthZone
+  id: AbyssZoneMidnight
+  name: abyss-depth-zone-midnight
+  minDepth: 500
+  maxDepth: 1000
+  ambientLight: 0.15
+
+- type: depthZone
+  id: AbyssZoneAbyss
+  name: abyss-depth-zone-abyss
+  minDepth: 1000
+  ambientLight: 0.0
