@@ -1,6 +1,10 @@
 using Content.Shared._Abyss.Flood;
 using Content.Shared.CCVar;
 using Content.Shared.Gravity;
+using Content.Shared.Hands;
+using Content.Shared.Hands.EntitySystems;
+using Content.Shared.Item.ItemToggle;
+using Content.Shared.Item.ItemToggle.Components;
 using Content.Shared.Inventory;
 using Content.Shared.Inventory.Events;
 using Content.Shared.Movement.Components;
@@ -31,6 +35,8 @@ public sealed class SwimmingSystem : EntitySystem
     [Dependency] private SharedGravitySystem _gravity = default!;
     [Dependency] private MovementSpeedModifierSystem _speed = default!;
     [Dependency] private InventorySystem _inventory = default!;
+    [Dependency] private SharedHandsSystem _hands = default!;
+    [Dependency] private ItemToggleSystem _toggle = default!;
     [Dependency] private IConfigurationManager _cfg = default!;
     [Dependency] private IGameTiming _timing = default!;
 
@@ -55,6 +61,13 @@ public sealed class SwimmingSystem : EntitySystem
 
         SubscribeLocalEvent<SwimSpeedModifierComponent, GotEquippedEvent>(OnEquipped);
         SubscribeLocalEvent<SwimSpeedModifierComponent, GotUnequippedEvent>(OnUnequipped);
+
+        // Abyss: heavy gear and dive scooters.
+        SubscribeLocalEvent<HeavyDiverComponent, GotEquippedEvent>(OnHeavyEquipped);
+        SubscribeLocalEvent<HeavyDiverComponent, GotUnequippedEvent>(OnHeavyUnequipped);
+        SubscribeLocalEvent<DiveScooterComponent, GotEquippedHandEvent>(OnScooterHandEquipped);
+        SubscribeLocalEvent<DiveScooterComponent, GotUnequippedHandEvent>(OnScooterHandUnequipped);
+        SubscribeLocalEvent<DiveScooterComponent, ItemToggledEvent>(OnScooterToggled);
     }
 
     /// <summary>
@@ -131,7 +144,7 @@ public sealed class SwimmingSystem : EntitySystem
             if (!HasComp<PhysicsComponent>(uid))
                 return;
 
-            EnsureComp<SwimmingComponent>(uid);
+            EnsureComp<SwimmingComponent>(uid).Heavy = HasHeavyGear(uid);
         }
         else
         {
@@ -147,7 +160,8 @@ public sealed class SwimmingSystem : EntitySystem
 
     private void OnIsWeightless(Entity<SwimmingComponent> ent, ref IsWeightlessEvent args)
     {
-        args.IsWeightless = true;
+        // Heavy divers sink: not weightless, so they walk with ground friction.
+        args.IsWeightless = !ent.Comp.Heavy;
         args.Handled = true;
     }
 
@@ -158,7 +172,12 @@ public sealed class SwimmingSystem : EntitySystem
 
     private void OnRefreshModifiers(Entity<SwimmingComponent> ent, ref RefreshWeightlessModifiersEvent args)
     {
+        // Heavy divers do not use swim propulsion at all.
+        if (ent.Comp.Heavy)
+            return;
+
         var modifier = SwimSpeedFraction;
+        modifier *= GetScooterMultiplier(ent.Owner);
         if (_inventory.TryGetSlotEntity(ent.Owner, "shoes", out var shoes)
             && TryComp(shoes, out SwimSpeedModifierComponent? fins))
         {
@@ -186,5 +205,70 @@ public sealed class SwimmingSystem : EntitySystem
     private void OnUnequipped(EntityUid uid, SwimSpeedModifierComponent comp, GotUnequippedEvent args)
     {
         _speed.RefreshWeightlessModifiers(args.Equipee);
+    }
+
+    /// <summary>True if any worn item is heavy diving gear. <paramref name="exclude"/> is ignored (for unequip events).</summary>
+    private bool HasHeavyGear(EntityUid mob, EntityUid? exclude = null)
+    {
+        var enumerator = _inventory.GetSlotEnumerator(mob);
+        while (enumerator.MoveNext(out var slot))
+        {
+            if (slot.ContainedEntity is { } item && item != exclude && HasComp<HeavyDiverComponent>(item))
+                return true;
+        }
+
+        return false;
+    }
+
+    private float GetScooterMultiplier(EntityUid mob)
+    {
+        var best = 1f;
+        foreach (var held in _hands.EnumerateHeld(mob))
+        {
+            if (TryComp(held, out DiveScooterComponent? scooter) && _toggle.IsActivated(held))
+                best = MathF.Max(best, scooter.SpeedMultiplier);
+        }
+
+        return best;
+    }
+
+    private void RefreshHeavy(EntityUid mob, EntityUid? exclude = null)
+    {
+        if (!_swimQuery.TryComp(mob, out var swim))
+            return;
+
+        swim.Heavy = HasHeavyGear(mob, exclude);
+        if (_timing.ApplyingState)
+            return;
+
+        _gravity.RefreshWeightless(mob);
+        _speed.RefreshWeightlessModifiers(mob);
+    }
+
+    private void OnHeavyEquipped(Entity<HeavyDiverComponent> ent, ref GotEquippedEvent args)
+    {
+        RefreshHeavy(args.Equipee);
+    }
+
+    private void OnHeavyUnequipped(Entity<HeavyDiverComponent> ent, ref GotUnequippedEvent args)
+    {
+        RefreshHeavy(args.Equipee, ent.Owner);
+    }
+
+    private void OnScooterHandEquipped(EntityUid uid, DiveScooterComponent comp, GotEquippedHandEvent args)
+    {
+        _speed.RefreshWeightlessModifiers(args.User);
+    }
+
+    private void OnScooterHandUnequipped(EntityUid uid, DiveScooterComponent comp, GotUnequippedHandEvent args)
+    {
+        _speed.RefreshWeightlessModifiers(args.User);
+    }
+
+    private void OnScooterToggled(Entity<DiveScooterComponent> ent, ref ItemToggledEvent args)
+    {
+        var holder = Transform(ent).ParentUid;
+        if (_swimQuery.HasComp(holder))
+            _speed.RefreshWeightlessModifiers(holder);
     }
 }
