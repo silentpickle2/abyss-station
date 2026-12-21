@@ -1,0 +1,241 @@
+# Generated per-creature definitions; edit freely.
+
+- type: entity
+  parent: BaseMobAbyssFaunaEldritch
+  id: MobAbyssDeepDweller
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Eldritch/deep_dweller.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.35
+        density: 70
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      140: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4
+  - type: MeleeWeapon
+    damage:
+      types:
+        Slash: 15
+  - type: StaminaDamageOnHit
+    damage: 12
+
+- type: entity
+  parent: BaseMobAbyssFaunaEldritch
+  id: MobAbyssEyeJelly
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Eldritch/eye_jelly.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 30
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      60: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.5
+    baseSprintSpeed: 2.5
+  - type: MeleeWeapon
+    damage:
+      types:
+        Poison: 8
+  - type: PointLight
+    radius: 3
+    energy: 1.2
+    color: "#7fd4ff"
+
+- type: entity
+  parent: BaseMobAbyssFaunaEldritch
+  id: MobAbyssMimic
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Eldritch/mimic.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 45
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      90: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 5
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 14
+
+- type: entity
+  parent: BaseMobAbyssFaunaEldritch
+  id: MobAbyssPrecursorDrone
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Eldritch/precursor_drone.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 50
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 5
+  - type: MeleeWeapon
+    damage:
+      types:
+        Shock: 10
+  - type: PointLight
+    radius: 3
+    energy: 1.2
+    color: "#7fd4ff"
+
+- type: entity
+  parent: BaseMobAbyssFaunaEldritch
+  id: MobAbyssTentacleMass
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Eldritch/tentacle_mass.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 100
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      200: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.5
+    baseSprintSpeed: 2.5
+  - type: MeleeWeapon
+    damage:
+      types:
+        Blunt: 20
+
+- type: entity
+  parent: BaseMobAbyssFaunaEldritch
+  id: MobAbyssWraith
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Eldritch/wraith.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 40
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      80: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 4
+    baseSprintSpeed: 6.5
+  - type: MeleeWeapon
+    damage:
+      types:
+        Cold: 10
+  - type: StaminaDamageOnHit
+    damage: 12
