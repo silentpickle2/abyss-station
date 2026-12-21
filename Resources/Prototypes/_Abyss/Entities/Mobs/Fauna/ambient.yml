@@ -1,0 +1,563 @@
+# Generated per-creature definitions; edit freely.
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssBlobfish
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/blobfish.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      30: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.5
+    baseSprintSpeed: 2.5
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 2
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssGlowfish
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/glowfish.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      10: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 4.5
+  - type: PointLight
+    radius: 2
+    energy: 0.8
+    color: "#9fd8ff"
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 1
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssHermitCrab
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/hermit_crab.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      25: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2
+    baseSprintSpeed: 3
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 1
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssKrillSwarm
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/krill_swarm.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      8: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 4
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssManta
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/manta.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 30
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      60: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 3
+    baseSprintSpeed: 5
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 3
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssMoonJelly
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/moon_jelly.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      20: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1
+    baseSprintSpeed: 2
+  - type: PointLight
+    radius: 2
+    energy: 0.8
+    color: "#9fd8ff"
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssNudibranch
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/nudibranch.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      12: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1
+    baseSprintSpeed: 1.5
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssOctopus
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/octopus.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      40: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2.5
+    baseSprintSpeed: 4
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 2
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssPinkJelly
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/pink_jelly.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      20: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1
+    baseSprintSpeed: 2
+  - type: PointLight
+    radius: 2
+    energy: 0.8
+    color: "#9fd8ff"
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssPressureCrab
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/pressure_crab.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 25
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      50: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2
+    baseSprintSpeed: 3
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 3
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssPufferfish
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/pufferfish.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      20: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2
+    baseSprintSpeed: 3.5
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 1
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssSeaTurtle
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/sea_turtle.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 35
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      70: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2
+    baseSprintSpeed: 3
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 3
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssSeahorse
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/seahorse.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      10: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.5
+    baseSprintSpeed: 2.5
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 1
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssTubeWorms
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/tube_worms.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      15: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 0.5
+    baseSprintSpeed: 0.5
+
+- type: entity
+  parent: BaseMobAbyssFaunaPassive
+  id: MobAbyssVentCrab
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Ambient/vent_crab.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.3
+        density: 20
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      40: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 2
+    baseSprintSpeed: 3
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 2

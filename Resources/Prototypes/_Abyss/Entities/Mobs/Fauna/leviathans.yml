@@ -1,0 +1,47 @@
+- type: entity
+  parent: BaseMobAbyssFaunaEldritch
+  id: MobAbyssTrenchLeviathan
+  components:
+  - type: Sprite
+    sprite: _Abyss/Mobs/Fauna/Leviathans/trench_leviathan.rsi
+    layers:
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
+      state: alive
+  - type: DamageStateVisuals
+    states:
+      Alive:
+        Base: alive
+      Dead:
+        Base: icon
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 1.8
+        density: 400
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      3000: Dead
+  - type: MovementSpeedModifier
+    baseWalkSpeed: 1.5
+    baseSprintSpeed: 2.5
+  - type: MeleeWeapon
+    attackRate: 0.7
+    range: 2.5
+    angle: 120
+    damage:
+      types:
+        Blunt: 45
+        Piercing: 35
+  - type: Stamina
+    critThreshold: 5000
+  - type: Butcherable
+    spawned:
+    - id: FoodMeatFish
+      amount: 12

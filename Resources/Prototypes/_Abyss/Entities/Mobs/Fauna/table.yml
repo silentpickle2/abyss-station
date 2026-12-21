@@ -1,0 +1,52 @@
+# Weighted ambient spawn table per depth zone. Used by FaunaSpawnSystem.
+- type: faunaTable
+  id: AbyssFaunaTable
+  zones:
+    AbyssZoneShelf:
+    - { proto: MobAbyssGlowfish, weight: 10 }
+    - { proto: MobAbyssSeahorse, weight: 8 }
+    - { proto: MobAbyssSeaTurtle, weight: 6 }
+    - { proto: MobAbyssKrillSwarm, weight: 8 }
+    - { proto: MobAbyssPufferfish, weight: 6 }
+    - { proto: MobAbyssHermitCrab, weight: 5 }
+    - { proto: MobAbyssManta, weight: 4 }
+    - { proto: MobAbyssNudibranch, weight: 4 }
+    - { proto: MobAbyssBarracuda, weight: 3 }
+    - { proto: MobAbyssBiter, weight: 3 }
+    AbyssZoneTwilight:
+    - { proto: MobAbyssManta, weight: 6 }
+    - { proto: MobAbyssOctopus, weight: 6 }
+    - { proto: MobAbyssMoonJelly, weight: 8 }
+    - { proto: MobAbyssPinkJelly, weight: 6 }
+    - { proto: MobAbyssKrillSwarm, weight: 5 }
+    - { proto: MobAbyssBarracuda, weight: 5 }
+    - { proto: MobAbyssMoray, weight: 4 }
+    - { proto: MobAbyssHunterSquid, weight: 4 }
+    - { proto: MobAbyssElectricEel, weight: 3 }
+    - { proto: MobAbyssSeaSpider, weight: 3 }
+    - { proto: MobAbyssLeech, weight: 3 }
+    AbyssZoneMidnight:
+    - { proto: MobAbyssBlobfish, weight: 8 }
+    - { proto: MobAbyssVentCrab, weight: 6 }
+    - { proto: MobAbyssTubeWorms, weight: 5 }
+    - { proto: MobAbyssPressureCrab, weight: 5 }
+    - { proto: MobAbyssAngler, weight: 6 }
+    - { proto: MobAbyssIsopod, weight: 5 }
+    - { proto: MobAbyssMantisShrimp, weight: 4 }
+    - { proto: MobAbyssPaleShark, weight: 3 }
+    - { proto: MobAbyssHunterSquid, weight: 3 }
+    - { proto: MobAbyssEyeJelly, weight: 2 }
+    - { proto: MobAbyssMimic, weight: 1 }
+    AbyssZoneAbyss:
+    - { proto: MobAbyssBlobfish, weight: 5 }
+    - { proto: MobAbyssTubeWorms, weight: 3 }
+    - { proto: MobAbyssAngler, weight: 6 }
+    - { proto: MobAbyssPaleShark, weight: 5 }
+    - { proto: MobAbyssIsopod, weight: 4 }
+    - { proto: MobAbyssEyeJelly, weight: 4 }
+    - { proto: MobAbyssMimic, weight: 3 }
+    - { proto: MobAbyssDeepDweller, weight: 4 }
+    - { proto: MobAbyssWraith, weight: 3 }
+    - { proto: MobAbyssTentacleMass, weight: 2 }
+    - { proto: MobAbyssPrecursorDrone, weight: 2 }
+    - { proto: MobAbyssTrenchLeviathan, weight: 0.5 }

@@ -24,4 +24,32 @@ public sealed class AbyssCVars
     /// <summary>Master switch for all crush damage.</summary>
     public static readonly CVarDef<bool> CrushEnabled =
         CVarDef.Create("abyss.crush.enabled", true, CVar.SERVER);
+
+    /// <summary>Master switch for ambient fauna spawning.</summary>
+    public static readonly CVarDef<bool> FaunaSpawnEnabled =
+        CVarDef.Create("abyss.fauna.enabled", true, CVar.SERVER);
+
+    /// <summary>Seconds between ambient fauna spawn passes.</summary>
+    public static readonly CVarDef<float> FaunaSpawnInterval =
+        CVarDef.Create("abyss.fauna.interval", 10f, CVar.SERVER);
+
+    /// <summary>Maximum spawned fauna per ocean map.</summary>
+    public static readonly CVarDef<int> FaunaMapCap =
+        CVarDef.Create("abyss.fauna.map_cap", 60, CVar.SERVER);
+
+    /// <summary>Maximum spawned fauna near a single player.</summary>
+    public static readonly CVarDef<int> FaunaPlayerCap =
+        CVarDef.Create("abyss.fauna.player_cap", 6, CVar.SERVER);
+
+    /// <summary>Closest distance in tiles from a player at which fauna may spawn (outside view range).</summary>
+    public static readonly CVarDef<float> FaunaMinSpawnDistance =
+        CVarDef.Create("abyss.fauna.min_spawn_distance", 28f, CVar.SERVER);
+
+    /// <summary>Farthest distance in tiles from a player at which fauna may spawn.</summary>
+    public static readonly CVarDef<float> FaunaMaxSpawnDistance =
+        CVarDef.Create("abyss.fauna.max_spawn_distance", 48f, CVar.SERVER);
+
+    /// <summary>Spawned fauna farther than this many tiles from every player are removed.</summary>
+    public static readonly CVarDef<float> FaunaDespawnDistance =
+        CVarDef.Create("abyss.fauna.despawn_distance", 90f, CVar.SERVER);
 }

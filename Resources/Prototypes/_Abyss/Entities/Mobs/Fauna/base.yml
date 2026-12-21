@@ -1,0 +1,89 @@
+# Base prototypes for Abyss fauna. They breathe water (see AquaticComponent), have no air needs and are
+# immune to depth crush.
+- type: entity
+  parent: [ SimpleSpaceMobBase, MobCombat ]
+  id: BaseMobAbyssFauna
+  abstract: true
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InputMover
+  - type: MobMover
+  - type: Physics
+  - type: MobState
+  - type: CombatMode
+  - type: Aquatic
+    dryDamage:
+      types:
+        Asphyxiation: 1
+  # Far deeper than any zone, so fauna are never crushed.
+  - type: CrushRating
+    maxDepth: 100000
+  - type: Sprite
+    drawdepth: Mobs
+  - type: Tag
+    tags:
+    - CannotSuicide
+    - DoorBumpOpener
+    - StunImmune
+  - type: NameIdentifier
+    group: GenericNumber
+
+# Peaceful wildlife that wanders and ignores everyone.
+- type: entity
+  parent: BaseMobAbyssFauna
+  id: BaseMobAbyssFaunaPassive
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - AbyssPassiveFauna
+  - type: HTN
+    rootTask:
+      task: IdleCompound
+
+# Predators that attack anything that is not fauna.
+- type: entity
+  parent: BaseMobAbyssFauna
+  id: BaseMobAbyssFaunaHostile
+  abstract: true
+  components:
+  - type: NpcFactionMember
+    factions:
+    - AbyssFauna
+  - type: HTN
+    rootTask:
+      task: SimpleHostileCompound
+    blackboard:
+      NavSmash: !type:Bool
+        true
+  - type: MeleeWeapon
+    hidden: false
+    altDisarm: false
+    angle: 0
+    animation: WeaponArcBite
+    soundHit:
+      path: /Audio/Effects/bite.ogg
+    # Zero out the generic combat damage inherited from MobCombat; creatures define their own.
+    damage:
+      groups:
+        Brute: 0
+
+- type: entity
+  parent: BaseMobAbyssFaunaHostile
+  id: BaseMobAbyssFaunaEldritch
+  abstract: true
+  components: []
+
+- type: npcFaction
+  id: AbyssPassiveFauna
+
+- type: npcFaction
+  id: AbyssFauna
+  hostile:
+  - NanoTrasen
+  - Syndicate
+  - PetsNT
+  - NFPirate
+  - NFSyndicate
+  - ExplorersExpeditionNF
+  - MercenariesExpeditionNF
