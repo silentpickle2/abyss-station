@@ -1,23 +1,34 @@
-job-name-warden = Warden
-job-name-security = Security Officer
+# Abyss: Warden < Corporate Security Warden
+job-name-warden = Corporate Security Warden
+# Abyss: Security Officer < Corporate Security Officer
+job-name-security = Corporate Security Officer
 job-name-cadet = Security Cadet
-job-name-hos = Head of Security
-job-name-detective = Detective
+# Abyss: Head of Security < Security Chief
+job-name-hos = Security Chief
+# Abyss: Detective < Corporate Security Detective
+job-name-detective = Corporate Security Detective
 job-name-borg = Cyborg
-job-name-scientist = Scientist
+# Abyss: Scientist < Marine Researcher
+job-name-scientist = Marine Researcher
 job-name-research-assistant = Research Assistant
+# Abyss: Research Director < Research Director
 job-name-rd = Research Director
 job-name-psychologist = Psychologist
 job-name-intern = Medical Intern
 job-name-doctor = Medical Doctor
 job-name-paramedic = Paramedic
+# Abyss: Chief Medical Officer < Chief Medical Officer
 job-name-cmo = Chief Medical Officer
 job-name-chemist = Chemist
 job-name-technical-assistant = Technical Assistant
-job-name-engineer = Station Engineer
-job-name-atmostech = Atmospheric Technician
-job-name-hop = Head of Personnel
-job-name-captain = Captain
+# Abyss: Station Engineer < Hull Engineer
+job-name-engineer = Hull Engineer
+# Abyss: Atmospheric Technician < Flood Control Technician
+job-name-atmostech = Flood Control Technician
+# Abyss: Head of Personnel < Operations Chief
+job-name-hop = Operations Chief
+# Abyss: Captain < Habitat Director
+job-name-captain = Habitat Director
 job-name-serviceworker = Service Worker
 job-name-centcomoff = CentComm Official
 job-name-cburn = Centcomm Quarantine Officer
@@ -27,16 +38,20 @@ job-name-musician = Musician
 job-name-librarian = Librarian
 job-name-lawyer = Lawyer
 job-name-mime = Mime
+# Abyss: Chief Engineer < Chief Engineer
 job-name-ce = Chief Engineer
 job-name-janitor = Janitor
 job-name-chaplain = Chaplain
 job-name-botanist = Botanist
 job-name-bartender = Bartender
 job-name-passenger = Passenger
-job-name-salvagespec = Salvage Specialist
+# Abyss: Salvage Specialist < Vent Miner
+job-name-salvagespec = Vent Miner
 job-name-station-ai = Station AI
-job-name-qm = Quartermaster
-job-name-cargotech = Cargo Technician
+# Abyss: Quartermaster < Logistics Officer
+job-name-qm = Logistics Officer
+# Abyss: Cargo Technician < Logistics Technician
+job-name-cargotech = Logistics Technician
 job-name-chef = Chef
 job-name-clown = Clown
 job-name-ertleader = ERT Leader

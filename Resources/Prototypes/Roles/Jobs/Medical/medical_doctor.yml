@@ -3,7 +3,8 @@
   name: job-name-doctor
   description: job-description-doctor
   playTimeTracker: JobMedicalDoctor
-  setPreference: false # Frontier
+  # Abyss: habitat job, selectable
+  setPreference: true # Frontier: false
   requirements:
     - !type:DepartmentTimeRequirement
       department: Medical

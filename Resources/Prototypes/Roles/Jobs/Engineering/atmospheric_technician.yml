@@ -3,7 +3,8 @@
   name: job-name-atmostech
   description: job-description-atmostech
   playTimeTracker: JobAtmosphericTechnician
-  setPreference: false # Frontier
+  # Abyss: habitat job, selectable
+  setPreference: true # Frontier: false
   requirements:
   - !type:DepartmentTimeRequirement
     department: Engineering

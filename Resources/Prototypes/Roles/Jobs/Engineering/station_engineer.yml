@@ -3,7 +3,8 @@
   name: job-name-engineer
   description: job-description-engineer
   playTimeTracker: JobStationEngineer
-  setPreference: false # Frontier
+  # Abyss: habitat job, selectable
+  setPreference: true # Frontier: false
   requirements:
     - !type:DepartmentTimeRequirement
       department: Engineering

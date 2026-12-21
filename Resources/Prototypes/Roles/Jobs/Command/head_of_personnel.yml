@@ -61,7 +61,8 @@
   - !type:AddComponentSpecial
     components:
       - type: CommandStaff
-  setPreference: false # Frontier
+  # Abyss: habitat job, selectable
+  setPreference: true # Frontier: false
 
 - type: startingGear
   id: HoPGear

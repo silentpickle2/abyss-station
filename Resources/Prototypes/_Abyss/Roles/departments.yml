@@ -1,0 +1,12 @@
+# Corporate habitat security. The Frontier "Security" department id is Maritime Patrol (the former NFSD).
+- type: department
+  id: AbyssCorporateSecurity
+  name: department-AbyssCorporateSecurity
+  description: department-AbyssCorporateSecurity-description
+  color: "#DE3A3A"
+  weight: 20
+  primary: false
+  roles:
+  - Detective
+  - SecurityOfficer
+  - Warden
