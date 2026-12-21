@@ -1,0 +1,122 @@
+# Diving gear. Our RSIs only have an "icon" state, so inhand and equipped visuals
+# point at the closest upstream RSI while the world/icon sprite uses ours.
+
+- type: entity
+  parent: OxygenTank
+  id: AbyssScubaTank
+  name: scuba tank
+  description: A compressed air tank for diving. Wear it on your back and connect it to a dive mask.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Diving/scuba_tank.rsi
+    state: icon
+  - type: GasTank
+    outputPressure: 30.4
+    air:
+      # roughly 20 minutes of air
+      volume: 8
+      moles:
+        - 0.88 # oxygen
+        - 3.12 # nitrogen
+      temperature: 293.15
+
+- type: entity
+  parent: OxygenTank
+  id: AbyssRebreather
+  name: rebreather
+  description: A closed-circuit breathing unit with a large gas reserve. Supplies breathable air for much longer than a scuba tank.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Diving/rebreather.rsi
+    state: icon
+  - type: GasTank
+    outputPressure: 30.4
+    air:
+      # roughly 50 minutes of air
+      volume: 12
+      moles:
+        - 2.2 # oxygen
+        - 5.8 # nitrogen
+      temperature: 293.15
+
+- type: entity
+  parent: ClothingMaskBreath
+  id: AbyssDiveMask
+  name: dive mask
+  description: A sealed mask that connects to a gas tank. Required to breathe underwater.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Diving/dive_mask.rsi
+    state: icon
+  - type: Item
+    sprite: Clothing/Mask/breath.rsi
+
+- type: entity
+  parent: ClothingHeadHelmetEVA
+  id: AbyssDiveHelmet
+  name: dive helmet
+  description: A rigid pressure helmet for deep work. Seals against a dive suit and works with internals.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Diving/dive_helmet.rsi
+    state: icon
+  - type: Item
+    sprite: Clothing/Head/Helmets/eva.rsi
+
+- type: entity
+  parent: ClothingShoesBase
+  id: AbyssSwimFins
+  name: swim fins
+  description: Rubber fins that make swimming much faster. Awkward to walk in.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Objects/Diving/swim_fins.rsi
+    state: icon
+  - type: Item
+    sprite: Clothing/Shoes/Boots/jackboots.rsi
+  - type: Clothing
+    sprite: Clothing/Shoes/Boots/jackboots.rsi
+  - type: ClothingSpeedModifier
+    walkModifier: 0.85
+    sprintModifier: 0.85
+  - type: SwimSpeedModifier
+    modifier: 1.5
+
+- type: entity
+  parent: FlashlightLantern
+  id: AbyssDiveLight
+  name: dive light
+  description: A waterproof handheld lamp with a strong, bluish beam.
+  components:
+  - type: PointLight
+    enabled: false
+    color: "#a8d8ff"
+    mask: /Textures/Effects/LightMasks/cone.png
+    autoRot: true
+    radius: 9
+    energy: 1.8
+    netsync: false
+
+# Test/convenience locker with a full diving kit.
+- type: entity
+  parent: LockerBase
+  id: AbyssLockerDiving
+  name: diving equipment locker
+  description: Dive masks, tanks and fins for working outside the station.
+  components:
+  - type: Appearance
+  - type: EntityStorageVisuals
+    stateBaseClosed: mining
+    stateDoorOpen: mining_open
+    stateDoorClosed: mining_door
+  - type: StorageFill
+    contents:
+    - id: AbyssDiveMask
+      amount: 2
+    - id: AbyssScubaTank
+      amount: 2
+    - id: AbyssSwimFins
+      amount: 2
+    - id: AbyssDiveLight
+    - id: AbyssRebreather
+    - id: AbyssDiveHelmet
