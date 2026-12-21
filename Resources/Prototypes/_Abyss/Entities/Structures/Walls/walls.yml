@@ -1,0 +1,134 @@
+# Habitat hull: ordinary station wall, same durability as a solid wall.
+- type: entity
+  parent: BaseWall
+  id: AbyssWallHabitatHull
+  name: habitat hull wall
+  description: A plain steel hull plate, painted in habitat colors.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Structures/Walls/habitat_hull.rsi
+    state: full
+  - type: Icon
+    sprite: _Abyss/Structures/Walls/habitat_hull.rsi
+    state: full
+  - type: Construction
+    graph: AbyssWallHabitatHull
+    node: wall
+  - type: RCDDeconstructable
+    cost: 6
+    delay: 8
+    fx: EffectRCDDeconstruct8
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 400
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+    - trigger:
+        !type:DamageTrigger
+        damage: 200
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+      - !type:ChangeConstructionNodeBehavior
+        node: girder
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: IconSmooth
+    key: walls
+    base: solid
+
+# Pressure hull: reinforced wall for deep sections, tougher than WallReinforced.
+- type: entity
+  parent: BaseWall
+  id: AbyssWallPressureHull
+  name: pressure hull wall
+  description: Thick, rib-reinforced plating built to hold back the weight of the sea.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Structures/Walls/pressure_hull.rsi
+    state: full
+  - type: Icon
+    sprite: _Abyss/Structures/Walls/pressure_hull.rsi
+    state: rgeneric
+  - type: Construction
+    graph: AbyssWallPressureHull
+    node: wall
+  - type: Damageable
+    damageContainer: StructuralInorganic
+    damageModifierSet: StructuralMetallicStrong
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 900
+      behaviors:
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+    - trigger:
+        !type:DamageTrigger
+        damage: 600
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+      - !type:ChangeConstructionNodeBehavior
+        node: girder
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: IconSmooth
+    key: walls
+    base: reinf_over
+  - type: StaticPrice
+    price: 150
+  - type: RadiationBlocker
+    resistance: 5
+  - type: RCDDeconstructable
+    cost: 6
+    delay: 8
+    fx: EffectRCDDeconstruct8
+
+# Decorative rusted wreck wall. Not constructable; for maps and wrecks only.
+- type: entity
+  parent: BaseWall
+  id: AbyssWallWreck
+  name: corroded wreck wall
+  description: Rusted, barnacle-crusted plating from a long-sunken hull.
+  components:
+  - type: Sprite
+    sprite: _Abyss/Structures/Walls/wreck.rsi
+    state: full
+  - type: Icon
+    sprite: _Abyss/Structures/Walls/wreck.rsi
+    state: full
+  - type: Destructible
+    thresholds:
+    - trigger:
+        !type:DamageTrigger
+        damage: 150
+      behaviors:
+      - !type:PlaySoundBehavior
+        sound:
+          collection: MetalSlam
+      - !type:SpawnEntitiesBehavior
+        spawn:
+          SheetSteel1:
+            min: 0
+            max: 1
+          PartRodMetal1:
+            min: 1
+            max: 2
+      - !type:DoActsBehavior
+        acts: ["Destruction"]
+  - type: IconSmooth
+    key: walls
+    base: solid

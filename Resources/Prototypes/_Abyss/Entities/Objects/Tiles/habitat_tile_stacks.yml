@@ -1,0 +1,95 @@
+- type: stack
+  id: FloorTileAbyssHabitatCargoDeck
+  name: stack-abyss-habitat-cargo-deck-tile
+  spawn: FloorTileItemAbyssHabitatCargoDeck
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatCarpetNavy
+  name: stack-abyss-habitat-carpet-navy-tile
+  spawn: FloorTileItemAbyssHabitatCarpetNavy
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatCatwalkGrate
+  name: stack-abyss-habitat-catwalk-grate-tile
+  spawn: FloorTileItemAbyssHabitatCatwalkGrate
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatCheckerTeal
+  name: stack-abyss-habitat-checker-teal-tile
+  spawn: FloorTileItemAbyssHabitatCheckerTeal
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatDeckDark
+  name: stack-abyss-habitat-deck-dark-tile
+  spawn: FloorTileItemAbyssHabitatDeckDark
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatDeckMono
+  name: stack-abyss-habitat-deck-mono-tile
+  spawn: FloorTileItemAbyssHabitatDeckMono
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatDeckRusted
+  name: stack-abyss-habitat-deck-rusted-tile
+  spawn: FloorTileItemAbyssHabitatDeckRusted
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatDeckTeal
+  name: stack-abyss-habitat-deck-teal-tile
+  spawn: FloorTileItemAbyssHabitatDeckTeal
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatDiamondPlate
+  name: stack-abyss-habitat-diamond-plate-tile
+  spawn: FloorTileItemAbyssHabitatDiamondPlate
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatDrainGrate
+  name: stack-abyss-habitat-drain-grate-tile
+  spawn: FloorTileItemAbyssHabitatDrainGrate
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatFreezer
+  name: stack-abyss-habitat-freezer-tile
+  spawn: FloorTileItemAbyssHabitatFreezer
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatHazardStripe
+  name: stack-abyss-habitat-hazard-stripe-tile
+  spawn: FloorTileItemAbyssHabitatHazardStripe
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatLabWhite
+  name: stack-abyss-habitat-lab-white-tile
+  spawn: FloorTileItemAbyssHabitatLabWhite
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatMedbayTeal
+  name: stack-abyss-habitat-medbay-teal-tile
+  spawn: FloorTileItemAbyssHabitatMedbayTeal
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatPortholeGlass
+  name: stack-abyss-habitat-porthole-glass-tile
+  spawn: FloorTileItemAbyssHabitatPortholeGlass
+  maxCount: 30
+
+- type: stack
+  id: FloorTileAbyssHabitatRubberMat
+  name: stack-abyss-habitat-rubber-mat-tile
+  spawn: FloorTileItemAbyssHabitatRubberMat
+  maxCount: 30
