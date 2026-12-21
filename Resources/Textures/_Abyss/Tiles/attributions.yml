@@ -158,3 +158,13 @@
   copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
   source: "https://github.com/silentpickle2/abyss-station"
 
+- files: ["Seafloor/silt_pebbles.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
+- files: ["Seafloor/algae_filaments.png"]
+  license: "CC-BY-SA-3.0"
+  copyright: "Generated with PixelLab for Abyssal Station 14 (github.com/silentpickle2/abyss-station)"
+  source: "https://github.com/silentpickle2/abyss-station"
+
