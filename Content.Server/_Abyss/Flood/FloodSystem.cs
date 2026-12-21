@@ -127,6 +127,7 @@ public sealed partial class FloodSystem : EntitySystem
     private void OnOceanStartup(Entity<OceanMapComponent> ent, ref ComponentStartup args)
     {
         EnsureOceanAtmosphere(ent.Owner);
+        EnsureComp<OceanWaterComponent>(ent.Owner); // Abyss: networked marker for client prediction
     }
 
     /// <summary>
