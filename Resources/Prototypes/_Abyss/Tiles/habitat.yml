@@ -1,0 +1,191 @@
+- type: tile
+  id: FloorAbyssHabitatCargoDeck
+  name: tiles-abyss-habitat-cargo-deck
+  sprite: /Textures/_Abyss/Tiles/Habitat/cargo_deck.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatCargoDeck
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatCarpetNavy
+  name: tiles-abyss-habitat-carpet-navy
+  sprite: /Textures/_Abyss/Tiles/Habitat/carpet_navy.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepCarpet
+  itemDrop: FloorTileItemAbyssHabitatCarpetNavy
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatCatwalkGrate
+  name: tiles-abyss-habitat-catwalk-grate
+  sprite: /Textures/_Abyss/Tiles/Habitat/catwalk_grate.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepCatwalk
+  itemDrop: FloorTileItemAbyssHabitatCatwalkGrate
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatCheckerTeal
+  name: tiles-abyss-habitat-checker-teal
+  sprite: /Textures/_Abyss/Tiles/Habitat/checker_teal.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatCheckerTeal
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatDeckDark
+  name: tiles-abyss-habitat-deck-dark
+  sprite: /Textures/_Abyss/Tiles/Habitat/deck_dark.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatDeckDark
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatDeckMono
+  name: tiles-abyss-habitat-deck-mono
+  sprite: /Textures/_Abyss/Tiles/Habitat/deck_mono.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatDeckMono
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatDeckRusted
+  name: tiles-abyss-habitat-deck-rusted
+  sprite: /Textures/_Abyss/Tiles/Habitat/deck_rusted.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatDeckRusted
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatDeckTeal
+  name: tiles-abyss-habitat-deck-teal
+  sprite: /Textures/_Abyss/Tiles/Habitat/deck_teal.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatDeckTeal
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatDiamondPlate
+  name: tiles-abyss-habitat-diamond-plate
+  sprite: /Textures/_Abyss/Tiles/Habitat/diamond_plate.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepPlating
+  itemDrop: FloorTileItemAbyssHabitatDiamondPlate
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatDrainGrate
+  name: tiles-abyss-habitat-drain-grate
+  sprite: /Textures/_Abyss/Tiles/Habitat/drain_grate.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepCatwalk
+  itemDrop: FloorTileItemAbyssHabitatDrainGrate
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatFreezer
+  name: tiles-abyss-habitat-freezer
+  sprite: /Textures/_Abyss/Tiles/Habitat/freezer.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatFreezer
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatHazardStripe
+  name: tiles-abyss-habitat-hazard-stripe
+  sprite: /Textures/_Abyss/Tiles/Habitat/hazard_stripe.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepPlating
+  itemDrop: FloorTileItemAbyssHabitatHazardStripe
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatLabWhite
+  name: tiles-abyss-habitat-lab-white
+  sprite: /Textures/_Abyss/Tiles/Habitat/lab_white.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatLabWhite
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatMedbayTeal
+  name: tiles-abyss-habitat-medbay-teal
+  sprite: /Textures/_Abyss/Tiles/Habitat/medbay_teal.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatMedbayTeal
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatPortholeGlass
+  name: tiles-abyss-habitat-porthole-glass
+  sprite: /Textures/_Abyss/Tiles/Habitat/porthole_glass.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatPortholeGlass
+  heatCapacity: 10000
+
+- type: tile
+  id: FloorAbyssHabitatRubberMat
+  name: tiles-abyss-habitat-rubber-mat
+  sprite: /Textures/_Abyss/Tiles/Habitat/rubber_mat.png
+  baseTurf: Plating
+  isSubfloor: false
+  deconstructTools: [ Prying ]
+  footstepSounds:
+    collection: FootstepFloor
+  itemDrop: FloorTileItemAbyssHabitatRubberMat
+  heatCapacity: 10000

@@ -1,0 +1,197 @@
+- type: tile
+  id: FloorAbyssSand
+  name: tiles-abyss-sand
+  sprite: /Textures/_Abyss/Tiles/Seafloor/sand.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssSandRipple
+  name: tiles-abyss-sand-ripple
+  sprite: /Textures/_Abyss/Tiles/Seafloor/sand_ripple.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssSilt
+  name: tiles-abyss-silt
+  sprite: /Textures/_Abyss/Tiles/Seafloor/silt.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssAbyssalSilt
+  name: tiles-abyss-abyssal-silt
+  sprite: /Textures/_Abyss/Tiles/Seafloor/abyssal_silt.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssSiltPebbles
+  name: tiles-abyss-silt-pebbles
+  sprite: /Textures/_Abyss/Tiles/Seafloor/silt_pebbles.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssBlackSand
+  name: tiles-abyss-black-sand
+  sprite: /Textures/_Abyss/Tiles/Seafloor/black_sand.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssBasalt
+  name: tiles-abyss-basalt
+  sprite: /Textures/_Abyss/Tiles/Seafloor/basalt.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssBasaltCracked
+  name: tiles-abyss-basalt-cracked
+  sprite: /Textures/_Abyss/Tiles/Seafloor/basalt_cracked.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssCoralRubble
+  name: tiles-abyss-coral-rubble
+  sprite: /Textures/_Abyss/Tiles/Seafloor/coral_rubble.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssIceSeabed
+  name: tiles-abyss-ice-seabed
+  sprite: /Textures/_Abyss/Tiles/Seafloor/ice_seabed.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepSnow
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssIronSediment
+  name: tiles-abyss-iron-sediment
+  sprite: /Textures/_Abyss/Tiles/Seafloor/iron_sediment.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssKelpBed
+  name: tiles-abyss-kelp-bed
+  sprite: /Textures/_Abyss/Tiles/Seafloor/kelp_bed.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepGrass
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssMarineSnow
+  name: tiles-abyss-marine-snow
+  sprite: /Textures/_Abyss/Tiles/Seafloor/marine_snow.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepSnow
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssSeaGrass
+  name: tiles-abyss-sea-grass
+  sprite: /Textures/_Abyss/Tiles/Seafloor/sea_grass.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepGrass
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssShellGravel
+  name: tiles-abyss-shell-gravel
+  sprite: /Textures/_Abyss/Tiles/Seafloor/shell_gravel.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssSulfurCrust
+  name: tiles-abyss-sulfur-crust
+  sprite: /Textures/_Abyss/Tiles/Seafloor/sulfur_crust.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssAlgaeMat
+  name: tiles-abyss-algae-mat
+  sprite: /Textures/_Abyss/Tiles/Seafloor/algae_mat.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepGrass
+  heatCapacity: 10000
+  weather: false
+  indestructible: true
+
+- type: tile
+  id: FloorAbyssAlgaeFilaments
+  name: tiles-abyss-algae-filaments
+  sprite: /Textures/_Abyss/Tiles/Seafloor/algae_filaments.png
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepGrass
+  heatCapacity: 10000
+  weather: false
+  indestructible: true

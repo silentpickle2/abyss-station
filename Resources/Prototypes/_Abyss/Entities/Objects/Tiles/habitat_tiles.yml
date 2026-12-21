@@ -1,0 +1,255 @@
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatCargoDeck
+  name: cargo deck tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatCargoDeck
+  - type: Stack
+    stackType: FloorTileAbyssHabitatCargoDeck
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatCarpetNavy
+  name: navy carpet tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatCarpetNavy
+  - type: Stack
+    stackType: FloorTileAbyssHabitatCarpetNavy
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatCatwalkGrate
+  name: catwalk grate tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatCatwalkGrate
+  - type: Stack
+    stackType: FloorTileAbyssHabitatCatwalkGrate
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatCheckerTeal
+  name: teal checker tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatCheckerTeal
+  - type: Stack
+    stackType: FloorTileAbyssHabitatCheckerTeal
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatDeckDark
+  name: dark deck tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatDeckDark
+  - type: Stack
+    stackType: FloorTileAbyssHabitatDeckDark
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatDeckMono
+  name: monochrome deck tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatDeckMono
+  - type: Stack
+    stackType: FloorTileAbyssHabitatDeckMono
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatDeckRusted
+  name: rusted deck tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatDeckRusted
+  - type: Stack
+    stackType: FloorTileAbyssHabitatDeckRusted
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatDeckTeal
+  name: teal deck tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatDeckTeal
+  - type: Stack
+    stackType: FloorTileAbyssHabitatDeckTeal
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatDiamondPlate
+  name: diamond plate tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatDiamondPlate
+  - type: Stack
+    stackType: FloorTileAbyssHabitatDiamondPlate
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatDrainGrate
+  name: drain grate tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatDrainGrate
+  - type: Stack
+    stackType: FloorTileAbyssHabitatDrainGrate
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatFreezer
+  name: freezer floor tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatFreezer
+  - type: Stack
+    stackType: FloorTileAbyssHabitatFreezer
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatHazardStripe
+  name: hazard stripe tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatHazardStripe
+  - type: Stack
+    stackType: FloorTileAbyssHabitatHazardStripe
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatLabWhite
+  name: laboratory floor tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatLabWhite
+  - type: Stack
+    stackType: FloorTileAbyssHabitatLabWhite
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatMedbayTeal
+  name: medical bay floor tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatMedbayTeal
+  - type: Stack
+    stackType: FloorTileAbyssHabitatMedbayTeal
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatPortholeGlass
+  name: porthole glass floor tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatPortholeGlass
+  - type: Stack
+    stackType: FloorTileAbyssHabitatPortholeGlass
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemAbyssHabitatRubberMat
+  name: rubber mat tile
+  components:
+  - type: Sprite
+    state: steel
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorAbyssHabitatRubberMat
+  - type: Stack
+    stackType: FloorTileAbyssHabitatRubberMat
