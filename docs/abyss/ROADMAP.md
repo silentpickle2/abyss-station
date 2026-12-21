@@ -12,10 +12,10 @@ Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md)
 ## M1 — MVP: habitat, flood, dive
 - [x] Ocean tile: tiles outside a grid act as endless water at the map's depth pressure
 - [x] Flood system v1: per-tile water level inside atmos, air displacement, spreading through non-airtight tiles, breaches, drowning
-- [x] Waterline overlay for flooded tiles (outside tint still to do)
-- [ ] Scuba gear and swimming movement with drag
-- [ ] Seafloor map with one small habitat
-- [ ] Classic jobs added or renamed according to the mapping in DESIGN.md, with recolored placeholder sprites
+- [x] Waterline overlay for flooded tiles, plus a basic tint and darkness outside
+- [x] Scuba gear and swimming movement with drag
+- [ ] Seafloor map with one small habitat (main sector is now an ocean map; Frontier outpost is the stand-in habitat; a real habitat map needs hand-mapping)
+- [x] Classic jobs added or renamed according to the mapping in DESIGN.md (sprites still upstream)
 - [ ] Frontier ships kept as stand-ins for subs
 
 ## M2 — Depth and subs
@@ -44,7 +44,7 @@ Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md)
 - [ ] Ore and vent mining
 - [ ] Dive mech
 - [ ] Deployable outpost modules
-- [ ] Fauna: ambient wildlife, predators, leviathans
+- [ ] Fauna: ambient wildlife, predators, leviathans (33 animated 4-direction sprites done, mob prototypes and AI to do)
 
 ## M5 — Polish and antagonists
 - [ ] Full visual pass: caustics, particulates, light falloff by depth
