@@ -52,4 +52,22 @@ public sealed class AbyssCVars
     /// <summary>Spawned fauna farther than this many tiles from every player are removed.</summary>
     public static readonly CVarDef<float> FaunaDespawnDistance =
         CVarDef.Create("abyss.fauna.despawn_distance", 90f, CVar.SERVER);
+
+    // Bends (decompression sickness)
+
+    /// <summary>Master switch for nitrogen load and the bends.</summary>
+    public static readonly CVarDef<bool> BendsEnabled =
+        CVarDef.Create("abyss.bends.enabled", true, CVar.SERVER);
+
+    /// <summary>Pressure depth in meters below which no nitrogen is absorbed.</summary>
+    public static readonly CVarDef<float> BendsMinDepth =
+        CVarDef.Create("abyss.bends.min_depth", 100f, CVar.SERVER);
+
+    /// <summary>Pressure depth in meters at which the target load reaches 1.</summary>
+    public static readonly CVarDef<float> BendsFullDepth =
+        CVarDef.Create("abyss.bends.full_depth", 300f, CVar.SERVER);
+
+    /// <summary>Ascent rate in meters per second above which a loaded diver gets the bends.</summary>
+    public static readonly CVarDef<float> BendsSafeAscentRate =
+        CVarDef.Create("abyss.bends.safe_ascent_rate", 0.4f, CVar.SERVER);
 }

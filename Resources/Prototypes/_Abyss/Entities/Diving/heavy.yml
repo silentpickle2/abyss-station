@@ -18,6 +18,7 @@
   - type: CrushRating
     maxDepth: 800
   - type: HeavyDiver
+  - type: PressurizedSuit
 
 - type: entity
   parent: ClothingHeadHardsuitBase
