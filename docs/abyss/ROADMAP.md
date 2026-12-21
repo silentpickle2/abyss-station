@@ -19,12 +19,12 @@ Each milestone should be playable when it's finished. See [DESIGN.md](DESIGN.md)
 - [ ] Frontier ships kept as stand-ins for subs
 
 ## M2 — Depth and subs
-- [ ] Depth zones and crush ratings for subs, suits and divers
-- [ ] Hull stress and leaks below crush depth
-- [ ] Sonar console (passive mode and active ping)
-- [ ] Noise system and the helm noise meter
+- [x] Depth zones and crush ratings for subs, suits and divers (sector depth gradient 80 m to 1400 m)
+- [x] Hull stress and leaks below crush depth
+- [x] Sonar console (passive mode and active ping)
+- [x] Noise system and the helm noise meter
 - [ ] Compartment pumps and watertight bulkheads
-- [ ] Heavy diving suits that walk the seafloor, and underwater scooters
+- [x] Heavy diving suits that walk the seafloor, and underwater scooters
 - [ ] Procedural seafloor terrain
 
 ## M3 — Departments

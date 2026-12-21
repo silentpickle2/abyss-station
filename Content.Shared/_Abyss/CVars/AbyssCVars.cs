@@ -7,7 +7,7 @@ public sealed class AbyssCVars
 {
     /// <summary>Hull crush rating in meters for grids without a <c>CrushRating</c> component.</summary>
     public static readonly CVarDef<float> CrushDefaultGridRating =
-        CVarDef.Create("abyss.crush.default_grid_rating", 400f, CVar.SERVER | CVar.REPLICATED);
+        CVarDef.Create("abyss.crush.default_grid_rating", 1500f, CVar.SERVER | CVar.REPLICATED);
 
     /// <summary>Crush rating in meters of a diver with no rated gear.</summary>
     public static readonly CVarDef<float> CrushDefaultDiverRating =
